@@ -1,0 +1,37 @@
+name: Faderfield beta feedback
+description: Report an install problem or tell us how a practice mix went.
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for giving Faderfield a try. This report is public. Keep music files, recordings, personal paths, and account details out of the report.
+  - type: dropdown
+    id: session
+    attributes:
+      label: How far did you get?
+      options:
+        - I could not install or open the app
+        - I opened the app and tried one or more decks
+        - I finished a practice mix
+        - I used it again in a second session
+        - I have a suggestion
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Faderfield version
+      description: Use the About window or the version on the download page.
+  - type: input
+    id: setup
+    attributes:
+      label: Mac, macOS, and DJ setup
+      placeholder: Apple silicon or Intel, macOS version, controller model, and audio output
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Tell us what you tried, what you expected, and the exact step where the result differed. If you completed a mix, would you use Faderfield for another session?
+    validations:
+      required: true
