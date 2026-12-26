@@ -1,0 +1,356 @@
+# Groovari
+
+> Groovari is DJ software for Mac with large stacked waveforms, two or four decks, beat sync, real-time stems, 27 effects, a sampler and Automix. Imports rekordbox, Serato and Traktor libraries.
+
+Website: https://groovari.com/
+TikTok: https://www.tiktok.com/@groovari
+Instagram: https://www.instagram.com/groovari/
+Status: in development. The download will be available at https://groovari.com/ at launch.
+
+## Technical specifications
+
+- System requirements: macOS 14 or later, Apple silicon or Intel
+- Decks: 2 or 4
+- Audio formats: WAV, AIFF, CAF, FLAC, MP3, AAC, M4A, plus OGG and Opus where macOS supports them (up to 45 minutes per track)
+- Tempo range: ±6, ±10, ±16 or ±50 percent, with Key Lock
+- Performance pads: 10 modes, 16 hot cues per track, up to 16 pads per deck
+- Stems: Drums, Bass, Vocals and Music, processed on your Mac
+- Effects: 27 effects in 2 units, 16 Pad FX, 8 Color FX, 4 Release FX, Spin up
+- Sampler: 16 pads, up to 16 banks, sequencer with up to 64 steps
+- Library import: rekordbox XML, Serato, Traktor, Engine DJ, VirtualDJ, Music app, M3U, PLS, CUE
+- Export: rekordbox XML, M3U8, stems as WAV
+- Recording: 24-bit stereo WAV
+- Controllers: 24 presets, MIDI Learn, mapping import
+- Audio output: Built-in output, audio interfaces and controllers. Headphone cueing requires a device with four outputs
+- Internet connection: Not required
+
+## Features
+
+### Decks
+
+Two full-size decks or four compact decks, with large stacked waveforms, club-standard transport controls and real-time Key Lock.
+
+- [2 or 4 Decks](https://groovari.com/#2-or-4-decks): Perform with two decks or expand to four. In four-deck view, all waveforms are stacked together in the center, and every deck has its own transport, sync and pads. Both FX units can be assigned to any deck.
+- [PLAY and CUE](https://groovari.com/#play-and-cue): Club-standard transport controls. Set a cue point while paused, hold CUE to preview from it, and press PLAY to continue without a break.
+- [Deck Display](https://groovari.com/#deck-display): Read remaining time, BPM, tempo and key at a glance in large, high-contrast numerals. The time display turns orange for the last 30 seconds of a track.
+- [Precise Tempo Entry](https://groovari.com/#precise-tempo-entry): Enter any BPM from 40 to 300 with two decimal places and give a track a constant beatgrid at exactly that tempo.
+- [Beat Loop](https://groovari.com/#beat-loop): Start a perfectly timed loop with one click, from a quarter beat to 32 beats. Halve, double, exit or recall it at any time.
+- [Beat Jump](https://groovari.com/#beat-jump): Skip forward or back by 1, 4, 8, 16 or 32 beats without losing the beat. An active loop moves with the playhead.
+- [Key Shift](https://groovari.com/#key-shift): Transpose a track by up to 12 semitones in either direction without changing its tempo. Return to the original key with one click.
+- [Slip Mode](https://groovari.com/#slip-mode): Loop, scratch or hold a cue while the track continues silently in the background. On release, playback resumes exactly where it would have been.
+- [Deck Settings Panel](https://groovari.com/#deck-settings-panel): Fine-tune each deck in a single panel: tempo range, exact BPM, Key Lock, cue point, memory cues, the last loop and Slip Mode.
+- [Independent Channel Settings](https://groovari.com/#independent-channel-settings): Loading a new track leaves trim, EQ, filter and headphone cue exactly as you set them.
+- [Load Lock](https://groovari.com/#load-lock): Prevents a new track from being loaded onto a deck that is playing.
+- [Load Position](https://groovari.com/#load-position): Choose where a newly loaded track is cued: at the start, the main cue point, the earliest saved cue or the first audible sound.
+- [Drag and Drop Loading](https://groovari.com/#drag-and-drop-loading): Load tracks by dragging them to a deck, double-clicking or pressing LOAD on your controller. Files can go straight from the Finder to a deck.
+- [Instant Doubles](https://groovari.com/#instant-doubles): Duplicate the playing track on the other deck, including its position, tempo, key, loop, hot cues and stems.
+- [Tempo Range](https://groovari.com/#tempo-range): Set the tempo fader of each deck to ±6, ±10, ±16 or ±50 percent.
+- [Key Lock](https://groovari.com/#key-lock): Change the tempo of a track without changing its key. Key Lock is on by default and can be switched separately for each deck.
+- [Slip Reverse](https://groovari.com/#slip-reverse): On the DDJ-FLX4, hold SHIFT and PLAY to play a track backward, then release to continue in time. Ideal for masking a word.
+- [Needle Lock](https://groovari.com/#needle-lock): Protects a playing deck from accidental jumps. On a paused deck, click the track overview or drag the waveform to move the playhead.
+
+### Waveforms
+
+Large, stacked and sharp. All decks share one waveform display designed for visual beatmatching.
+
+- [Stacked Waveforms](https://groovari.com/#stacked-waveforms): All waveforms are stacked in the center of the window without a gap. When two tracks are in phase, their beat lines join into one continuous line.
+- [Beat and Bar Markers](https://groovari.com/#beat-and-bar-markers): Red lines mark the first beat of each bar, white lines the beats in between.
+- [3-Band Waveforms](https://groovari.com/#3-band-waveforms): Lows appear in blue, mids in orange and highs in white, so kicks, vocals and hi-hats are easy to identify.
+- [High Frame Rate Display](https://groovari.com/#high-frame-rate-display): Waveforms scroll at up to 120 frames per second on supported displays for precise visual beatmatching.
+- [Waveform Normalization](https://groovari.com/#waveform-normalization): Quiet tracks are enlarged to match loud ones, so every beat stays readable.
+- [Cue and Loop Markers](https://groovari.com/#cue-and-loop-markers): Hot cues appear on the waveform with their letter, name and color. Active loops are highlighted with their length.
+- [Track Overview](https://groovari.com/#track-overview): In two-deck view, see the entire track at a glance with phrases, hot cues, loops, minute markers and stem progress. On a paused deck, click to jump to any position.
+- [Tempo Change Markers](https://groovari.com/#tempo-change-markers): When a track changes tempo, Beatgrid mode displays the new BPM on the waveform at that point.
+- [Waveform Zoom](https://groovari.com/#waveform-zoom): Zoom in to two seconds of music or out to the entire track. The zoom level is shared by all decks.
+
+### Beats and Sync
+
+Automatic beat analysis, flexible beatgrids and a sync engine that holds your tracks together for the entire mix.
+
+- [Beat Analysis](https://groovari.com/#beat-analysis): Detects tempo, beats and downbeats automatically, entirely on your Mac.
+- [Dynamic Beatgrids](https://groovari.com/#dynamic-beatgrids): Live drummers, tempo changes and edits are mapped with a flexible beatgrid that follows the performance.
+- [3/4 Time Detection](https://groovari.com/#3-4-time-detection): Tracks in 3/4 are recognized and displayed with the correct bar markers.
+- [Tracks Without a Beat](https://groovari.com/#tracks-without-a-beat): Speech, ambient music and other tracks without a steady beat are identified, so you know which beatgrids to check.
+- [Automatic Track Analysis](https://groovari.com/#automatic-track-analysis): New tracks are analyzed as soon as you add them: tempo, beatgrid, key, level, phrases and waveform.
+- [Beatgrid Editing](https://groovari.com/#beatgrid-editing): Shift the grid by a millisecond, set the downbeat, adjust the BPM in steps of 0.01, halve or double the tempo, or restore the original analysis. Changes apply to the whole track or from the playhead onward.
+- [Tap Tempo](https://groovari.com/#tap-tempo): Tap along with a track to set its beatgrid.
+- [Beat Marker Editing](https://groovari.com/#beat-marker-editing): In Beatgrid mode, drag a beat marker by its handle to the correct position on the waveform.
+- [Beatgrid Metronome](https://groovari.com/#beatgrid-metronome): Check a beatgrid by ear with a click on every beat and an accent on the downbeat.
+- [Beatgrid Lock](https://groovari.com/#beatgrid-lock): Protect a finished beatgrid from edits, reanalysis and imports.
+- [SYNC and MASTER](https://groovari.com/#sync-and-master): Press SYNC to match tempo and phase with the master deck. MASTER selects the deck that leads the mix.
+- [Continuous Beat Sync](https://groovari.com/#continuous-beat-sync): Synced tracks stay locked through tempo changes and live drummers and, with Quantize on, through hot cues, beat jumps and loops.
+- [Half and Double Tempo Sync](https://groovari.com/#half-and-double-tempo-sync): Mix a 63 BPM track in sync with one at 126 BPM.
+- [Automatic Master Handover](https://groovari.com/#automatic-master-handover): When the master deck stops, a playing deck becomes the new master.
+- [Linked Tempo](https://groovari.com/#linked-tempo): Adjust the tempo of one synced deck, and all other synced decks follow instantly.
+- [Quantize](https://groovari.com/#quantize): Snap hot cues, loops and jumps to the beat. Choose whole, half, quarter or eighth beats.
+- [Sync Status](https://groovari.com/#sync-status): See at a glance whether a deck is in sync. If a tempo is out of range, Groovari tells you and leaves the track unchanged.
+- [Sync Modes](https://groovari.com/#sync-modes): Match tempo and beat automatically, or match the tempo only and align the beats by hand.
+- [BPM Analysis Range](https://groovari.com/#bpm-analysis-range): Define the tempo range for analysis: 55 to 220 BPM, or dedicated ranges for slow, dance and fast music.
+
+### Pads and Cues
+
+Eight pads per deck, ten pad modes and sixteen hot cues for every track.
+
+- [Performance Pads](https://groovari.com/#performance-pads-in-detail): Hot Cues, Beat Loops, Loop Rolls, Beat Jump, Stems, Sampler, Slicer, Key Shift, Pad FX and Beatgrid tools on eight pads for each deck.
+- [Dual Pad Rows](https://groovari.com/#dual-pad-rows): With two decks open, add a second row of pads to each and use two modes at the same time, such as Hot Cues and Stems.
+- [16 Hot Cues](https://groovari.com/#16-hot-cues): Set up to 16 hot cues per track, labeled A to P, and trigger them instantly.
+- [Cue Names and Colors](https://groovari.com/#cue-names-and-colors): Name each hot cue and choose from eight colors. Both appear on the pad and the waveform, and the color also marks the track overview.
+- [Hot Cue Editing](https://groovari.com/#hot-cue-editing): Right-click a pad to rename, recolor, move, swap or delete a hot cue, or to turn it into a loop.
+- [Saved Loops](https://groovari.com/#saved-loops): Store a running loop on an empty hot cue pad and recall it with a single press.
+- [Loop Roll](https://groovari.com/#loop-roll): Hold a pad to repeat a section from 1/32 to 4 beats while the track continues in the background.
+- [Slicer](https://groovari.com/#slicer): Divide a section of 1 to 16 beats into eight slices and rearrange them live on the pads.
+- [Key Shift Pads](https://groovari.com/#key-shift-pads): Transpose a track from −5 to +7 semitones with one press. Each pad shows the resulting key and highlights matches with the other deck.
+- [Pad FX](https://groovari.com/#pad-fx): Sixteen momentary effects: Rolls, Slip Roll, Pitch Roll, Gate, Build-Up, Echo, Hall, Low Pass, High Pass, Flanger, Crush, Noise Rise and Brake.
+- [Memory Cues](https://groovari.com/#memory-cues): Mark important points while preparing a set and recall them from the deck settings panel.
+
+### Stems
+
+Real-time stem separation on your Mac. Isolate drums, bass, vocals and music while the track plays.
+
+- [Real-Time Stem Separation](https://groovari.com/#real-time-stem-separation): Separate a track into Drums, Bass, Vocals and Music while it plays. All processing runs on your Mac, with no uploads and nothing extra to install.
+- [Playhead Priority](https://groovari.com/#playhead-priority): Start using stems before the whole track has been processed. The section at the playhead is separated first.
+- [Automatic Model Selection](https://groovari.com/#automatic-model-selection): Groovari chooses the best separation method for your Mac automatically.
+- [Independent Processing](https://groovari.com/#independent-processing): Stem separation runs separately from playback, so it cannot interrupt your performance.
+- [Stem Pads](https://groovari.com/#stem-pads): Switch individual stems on and off, or go straight to Vocals off, Only vocals, Drums off or Only drums.
+- [Stem Levels](https://groovari.com/#stem-levels): Set the level of each stem from 0 to 100 percent directly on its pad.
+- [Stem Preselection](https://groovari.com/#stem-preselection): Choose a stem setting before separation is complete. Groovari applies it as soon as the stems are ready.
+- [Progress and Control](https://groovari.com/#progress-and-control): Follow progress and remaining time directly on the pads. Stop or resume processing whenever you like.
+- [Stem Preparation](https://groovari.com/#stem-preparation): Process a playlist or your entire collection before the show.
+- [Storage Management](https://groovari.com/#storage-management): Limit the space used by stems to between 5 and 100 GB. Groovari always keeps at least 5 GB of your drive free.
+- [External Drive Support](https://groovari.com/#external-drive-support): Store your stems on any connected drive.
+- [Audio Fingerprinting](https://groovari.com/#audio-fingerprinting): Rename, retag or move a file, and its stems remain available.
+- [Stem Export](https://groovari.com/#stem-export): Export a track as four time-aligned WAV files: Drums, Bass, Vocals and Music.
+
+### Effects
+
+27 effects in two units, most of them synced to the beat, plus Color FX, Pad FX and Release FX.
+
+- [Dual FX Units](https://groovari.com/#dual-fx-units): Two effect units with three slots each. Chain effects in series and assign either unit to any combination of decks.
+- [27 Effects](https://groovari.com/#27-effects): Echoes, reverb, modulation, rhythm, repeats, filters and transitions, from Ping-Pong Echo and Tape Echo to Beat Repeat, Robot and Build-Up.
+- [Beat-Synced Timing](https://groovari.com/#beat-synced-timing): Set effect times from 1/32 to 32 beats, depending on the effect. Each click halves or doubles the length.
+- [FX Presets](https://groovari.com/#fx-presets): Start with eight presets: Phrase Echo, Dub Room, Big Hall, Long Rise, Chopped Wide, Under Water, Worn Tape and Jet Stream. Save your own combinations alongside them.
+- [Color FX](https://groovari.com/#color-fx): One knob per channel for eight effects: Filter, Dub Echo, Noise, Sweep, Crush, Space, Pitch and Jet.
+- [Release FX](https://groovari.com/#release-fx): End a track with an Echo, Reverb, Brake or Backspin, or bring in the next one with a Spin up.
+- [Natural FX Tails](https://groovari.com/#natural-fx-tails): Echoes and reverbs fade out naturally when you close the fader or switch an effect off.
+- [Hardware FX Control](https://groovari.com/#hardware-fx-control): Control Echo, Reverb, Delay, Flanger, Phaser and Roll from the effect section of the DDJ-FLX4.
+
+### Mixer and Audio
+
+A full DJ mixer next to your waveforms, with EQ or isolator, loudness matching and a look-ahead limiter.
+
+- [On-Screen Mixer](https://groovari.com/#on-screen-mixer): Trim, three-band EQ, Color FX, channel faders, headphone cue and crossfader, right next to the waveforms.
+- [Level Meters](https://groovari.com/#level-meters): Monitor every channel with peak-hold meters.
+- [Auto Gain](https://groovari.com/#auto-gain): Matches the perceived loudness of your tracks automatically.
+- [Real-Time Audio Engine](https://groovari.com/#real-time-audio-engine): Playback has priority over everything else in the app, from waveform rendering to track analysis.
+- [EQ and Isolator Modes](https://groovari.com/#eq-and-isolator-modes): Use High, Mid and Low as a classic EQ from −24 to +6 dB, or as an isolator that removes a band completely.
+- [Crossfader and Fader Curves](https://groovari.com/#crossfader-and-fader-curves): Choose from four crossfader curves and three channel fader curves, and assign each deck to the left, to the right or to both sides.
+- [Master Limiter](https://groovari.com/#master-limiter): Protects your output from clipping when loud tracks overlap.
+- [Signal Check](https://groovari.com/#signal-check): Monitor the output with peak levels for each deck and the master, limiter activity and error detection.
+- [Headphone Cueing](https://groovari.com/#headphone-cueing): Preview any deck in your headphones with a cue/master mix and separate level control.
+- [Automatic Output Recovery](https://groovari.com/#automatic-output-recovery): If an audio device is disconnected, Groovari pauses the decks and switches to the next available output.
+
+### Microphone
+
+A dedicated microphone channel with EQ, low cut and talkover.
+
+- [Microphone Channel](https://groovari.com/#microphone-channel): Connect a microphone to any input of your Mac or audio interface and control level, EQ, talkover and on-air status in its own strip.
+- [Microphone EQ and Low Cut](https://groovari.com/#microphone-eq-and-low-cut): Shape your voice with up to 18 dB of gain, a three-band EQ with ±12 dB and a low cut at 80, 100 or 120 Hz.
+- [Talkover](https://groovari.com/#talkover): Lowers the music automatically while you speak and restores it when you finish.
+- [Microphone Recording Option](https://groovari.com/#microphone-recording-option): Include your voice in recordings, or keep them music-only.
+
+### Sampler and Sequencer
+
+Sixteen pads, up to sixteen banks and a built-in step sequencer, all in time with your mix.
+
+- [Sampler](https://groovari.com/#sampler): Play samples from up to 16 banks with 16 pads each. Eight drum sounds are included.
+- [Drag and Drop Samples](https://groovari.com/#drag-and-drop-samples): Drop your own WAV, AIFF, CAF, FLAC, MP3 or AAC files onto the pads, plus OGG and Opus where macOS supports them.
+- [Pad Settings](https://groovari.com/#pad-settings): Adjust playback mode, level, pitch, color, name, quantize, tempo and output for each pad.
+- [Loop Capture](https://groovari.com/#loop-capture): Capture 1 to 64 beats from a playing track directly to a sampler pad.
+- [Sample Bank Export](https://groovari.com/#sample-bank-export): Save sample banks as folders to back up or share.
+- [Step Sequencer](https://groovari.com/#step-sequencer): Program patterns with 16, 32 or 64 steps, two velocity levels and swing.
+- [Live Pattern Recording](https://groovari.com/#live-pattern-recording): Play a rhythm on the pads and record it straight into the sequencer.
+- [Pattern Arrangement](https://groovari.com/#pattern-arrangement): Chain patterns into an arrangement of up to 64 parts and set the number of repeats for each.
+
+### Automix and Routines
+
+Let Groovari mix a playlist for you, or record your own moves and replay them in time.
+
+- [Automix](https://groovari.com/#automix): Mixes a playlist automatically in the style you choose: Automatic, Smooth, Bass swap, Echo out, Quick cut or One after another.
+- [Automatic Track Order](https://groovari.com/#automatic-track-order): Automix plays your tracks in an order based on tempo, key and intensity, in one of four shapes: Steady, Rising, Falling or Peak.
+- [Instant Takeover](https://groovari.com/#instant-takeover): Touch a channel fader, an EQ knob or a transport button during a transition to take control immediately, or press Take over at any time.
+- [Routines](https://groovari.com/#routines): Record hot cues, loops, beat jumps and fader cuts on a deck and replay them on demand.
+- [Automatic Routine Start](https://groovari.com/#automatic-routine-start): Arm a routine, and it starts by itself every time the track reaches its start position. With Repeat on, it plays again from the beginning until you take over.
+
+### Collection
+
+Find the right track with instant search, live filters and suggestions based on your own sets.
+
+- [Track List](https://groovari.com/#track-list): Browse your collection with preview waveform, artwork, BPM, key, duration, rating, color and comment. Arrange, resize or hide columns as you like.
+- [Quick Tagging](https://groovari.com/#quick-tagging): Rate, color-code and comment on tracks directly in the list. Ratings and colors can be applied to several tracks at once.
+- [Instant Search](https://groovari.com/#instant-search): Search title, artist, album, genre, year and comment as you type. Enter a key such as 8A or a tempo range such as 120-126 to narrow the results.
+- [Filter Bar](https://groovari.com/#filter-bar): Filter by tempo, matching keys, genre, color, rating and tracks you have not played in the current session.
+- [Follow Master](https://groovari.com/#follow-master): Limit the list to tracks that match the tempo or key of the master deck.
+- [Track Suggestions](https://groovari.com/#track-suggestions): Get up to 20 suggestions for the next track, each with the reason why it fits.
+- [Mix History](https://groovari.com/#mix-history): Track pairs you have mixed before are suggested again.
+- [Play Soon List](https://groovari.com/#play-soon-list): Collect upcoming tracks in a dedicated list, arrange them and mix them yourself or with Automix.
+- [Played Track Marking](https://groovari.com/#played-track-marking): Tracks you have already played in the current session are marked in the list.
+- [Playlists and Folders](https://groovari.com/#playlists-and-folders): Organize your music in playlists and nested folders with drag and drop.
+- [Smart Lists](https://groovari.com/#smart-lists): Create lists that update automatically based on up to eight rules, such as genre, BPM range and rating.
+- [Headphone Preview](https://groovari.com/#headphone-preview): Click the preview waveform in the list to hear a track in your headphones without loading it to a deck.
+- [Track Information](https://groovari.com/#track-information): View and edit title, artist, tempo, key and analysis data in one place.
+- [Undo and Redo](https://groovari.com/#undo-and-redo): Step back through up to 100 edits to hot cues, beatgrids, ratings, playlists and imports.
+- [Reference-Based Library](https://groovari.com/#reference-based-library): Add files or entire folders without moving, renaming or modifying them.
+- [Artwork and Metadata](https://groovari.com/#artwork-and-metadata): Artwork, title, artist and genre are read from your files and displayed in the list and on the decks.
+- [File Relocation](https://groovari.com/#file-relocation): Relocate moved files without losing hot cues, beatgrids, ratings or playlist entries.
+
+### Import and Export
+
+Bring your existing library with you, including hot cues, loops, beatgrids and playlists.
+
+- [Library Import](https://groovari.com/#library-import): Import your collection from other DJ software and review every change before it is applied.
+- [rekordbox Import](https://groovari.com/#rekordbox-import): Import tracks, playlists, folders, hot cues, memory cues, loops, beatgrids, ratings, comments and play counts from a rekordbox XML file.
+- [Serato Import](https://groovari.com/#serato-import): Import crates, subcrates, cue points, loops, beatgrids and track colors.
+- [Traktor Import](https://groovari.com/#traktor-import): Import playlists, folders, cue points, loops, beatgrids, ratings, comments and play counts.
+- [Engine DJ Import](https://groovari.com/#engine-dj-import): Import playlists, folders, up to eight hot cues and eight loops per track, edited beatgrids and ratings.
+- [VirtualDJ Import](https://groovari.com/#virtualdj-import): Import playlists, folders, hot cues, loops, beatgrids, ratings and play counts.
+- [Music App Import](https://groovari.com/#music-app-import): Import playlists, folders, ratings, comments and play counts from the Music app.
+- [Playlist File Import](https://groovari.com/#playlist-file-import): Open M3U, M3U8, PLS and CUE files as well as plain text lists.
+- [Protected Cues and Beatgrids](https://groovari.com/#protected-cues-and-beatgrids): Your existing hot cues, loops and beatgrids are never overwritten by an import.
+- [Track Matching](https://groovari.com/#track-matching): Tracks are matched by file, title, artist and duration. Unclear matches are listed for you to confirm.
+- [Import Undo](https://groovari.com/#import-undo): Reverse a complete import with one click.
+- [File Validation](https://groovari.com/#file-validation): Groovari checks the structure of library files before importing. Damaged files are rejected or listed in the preview, and nothing changes until you confirm.
+- [rekordbox XML Export](https://groovari.com/#rekordbox-xml-export): Export playlists with track information, beatgrids, hot cues, loops, memory cues and folders.
+- [Playlist Export](https://groovari.com/#playlist-export): Save any playlist as an M3U8 file for use in other players.
+
+### Backup and Library Care
+
+Automatic backups and duplicate management keep your collection safe and organized.
+
+- [Automatic Backup](https://groovari.com/#automatic-backup): Groovari backs up your library once a day, before every import, before merging duplicates and on demand.
+- [Restore](https://groovari.com/#restore): Return your library to any saved version.
+- [Duplicate Finder](https://groovari.com/#duplicate-finder): Find identical files, matching recordings and the same track in another format or under another name.
+- [Merge Duplicates](https://groovari.com/#merge-duplicates): Keep the best copy and combine the cues, playlists and play counts of the others. Audio files are never deleted.
+- [Crash-Safe Library](https://groovari.com/#crash-safe-library): Your library stays intact after a crash or power failure.
+
+### Key and Loudness
+
+Key detection and loudness analysis for harmonic mixing and consistent levels.
+
+- [Key Detection](https://groovari.com/#key-detection): Detects the musical key of each track and displays it from 1A to 12B for harmonic mixing.
+- [Key Change Detection](https://groovari.com/#key-change-detection): Points out possible key changes within a track and lists the key of each section.
+- [Key Confidence](https://groovari.com/#key-confidence): See how reliable each result is, along with the closest alternative.
+- [Loudness Analysis](https://groovari.com/#loudness-analysis): Measures perceived loudness and true peak levels as the basis for Auto Gain.
+- [Key Review](https://groovari.com/#key-review): Review uncertain keys, conflicting tags, key changes and manual corrections in one table.
+- [Manual Key Entry](https://groovari.com/#manual-key-entry): Enter a key yourself as a name or a number, such as F minor, Fm or 4A.
+
+### Recording and History
+
+Record your mixes in 24-bit quality with an automatic tracklist.
+
+- [Mix Recording](https://groovari.com/#mix-recording): Record the master output as a 24-bit WAV file, with optional automatic start, stop and splitting at silence.
+- [Automatic Tracklist](https://groovari.com/#automatic-tracklist): Every recording includes a timestamped list of the tracks you played.
+- [Recording Recovery](https://groovari.com/#recording-recovery): Recordings are preserved after a crash and continue in another folder if a drive runs full.
+- [Set History](https://groovari.com/#set-history): Review every set you have played and turn it into a playlist.
+
+### Controllers
+
+Presets for 24 DJ controllers, plus MIDI Learn for other devices.
+
+- [24 Controller Presets](https://groovari.com/#24-controller-presets): Presets for controllers from Pioneer DJ, AlphaTheta, Hercules and Reloop. The matching preset is selected when you connect your device.
+- [Synchronized Pad Modes](https://groovari.com/#synchronized-pad-modes): The pad mode you select on the DDJ-FLX4 appears on screen.
+- [LED and Meter Feedback](https://groovari.com/#led-and-meter-feedback): On the DDJ-FLX4, buttons, hot cue pads and level meters light up in sync with the app.
+- [Soft Takeover](https://groovari.com/#soft-takeover): Prevents sudden jumps when a hardware fader or knob does not match the on-screen position.
+- [MIDI Learn](https://groovari.com/#midi-learn): Assign 20 functions to the free controls of a MIDI controller. Select a function, press Listen and move the control.
+- [Controller Test](https://groovari.com/#controller-test): Check every control of the DDJ-FLX4 and save the result as a report.
+- [Mapping Import](https://groovari.com/#mapping-import): Open Groovari profiles, rekordbox MIDI tables and basic Mixxx presets.
+
+### Interface
+
+One clear window, inspired by standalone DJ systems and designed for dark booths.
+
+- [Single-Window Layout](https://groovari.com/#single-window-layout): Decks, mixer, effects, sampler and collection in one window, with the waveforms at the center.
+- [Dark Interface](https://groovari.com/#dark-interface): A high-contrast black and silver design for dark environments. Color is reserved for waveforms, cues and important status information.
+- [Context Menus](https://groovari.com/#context-menus): Menus open directly at the control you click and show colors, artwork and effects at a glance.
+- [Integrated Panels](https://groovari.com/#integrated-panels): Settings, track details and dialogs open inside the main window while the music continues.
+- [Preferences](https://groovari.com/#preferences): Thirteen sections cover audio, microphone, controllers, mixer, sampler, decks, waveforms, signal check, library, analysis, stems, recording and updates.
+- [Status Messages](https://groovari.com/#status-messages): Progress and notifications appear in a compact bar at the bottom of the window.
+- [Tooltips](https://groovari.com/#tooltips): Hover over a control to see its function, its keyboard shortcut or the reason why it is unavailable.
+- [Adaptive Layout](https://groovari.com/#adaptive-layout): The interface scales from 1000 × 760 points to full screen. PLAY, CUE, SYNC, time and BPM always remain visible.
+- [Accessibility](https://groovari.com/#accessibility): Decks, pads, knobs and lists support VoiceOver and keyboard navigation, with a clearly visible focus indicator.
+- [Safe Exit](https://groovari.com/#safe-exit): Groovari asks for confirmation before it quits while music is playing or a recording is active.
+
+### Installation and Privacy
+
+Notarized by Apple, ready to work offline and free of tracking.
+
+- [Apple Notarization](https://groovari.com/#apple-notarization): Groovari is signed with a Developer ID and notarized by Apple, so it opens on your Mac without workarounds.
+- [Automatic Updates](https://groovari.com/#automatic-updates): Check for updates once a day and install them when you quit.
+- [Optional Crash Reports](https://groovari.com/#optional-crash-reports): After a crash, you can review the report and decide whether to send it.
+- [Offline Operation](https://groovari.com/#offline-operation): Playback, analysis, stem separation, import and recording work without an internet connection.
+- [Universal App](https://groovari.com/#universal-app): Runs natively on Macs with Apple silicon and Intel processors, from macOS 14.
+
+## Compatible controllers
+
+- Pioneer DJ and AlphaTheta: DDJ-200, DDJ-400, DDJ-800, DDJ-1000, DDJ-1000SRT, DDJ-FLX2, DDJ-FLX4, DDJ-FLX6, DDJ-FLX10, DDJ-GRV6, DDJ-RB, DDJ-REV1, DDJ-REV5, DDJ-RR, DDJ-SB2, DDJ-SB3, DDJ-SX3, XDJ-RX3, XDJ-XZ
+- Hercules: DJControl Inpulse 200, DJControl Inpulse 300, DJControl Inpulse 500
+- Reloop: Beatmix 2, Beatmix 4
+
+Presets are based on the MIDI documentation of the manufacturers. Hardware verification is still pending, and available functions vary by model. Other MIDI controllers can be assigned with MIDI Learn.
+
+## Frequently asked questions
+
+### What is Groovari?
+
+Groovari is DJ software for Mac. It combines two or four decks with large stacked waveforms, beat sync, real-time stems, 27 effects, performance pads, a sampler and Automix in a single window.
+
+### When will Groovari be available?
+
+Groovari is currently in development. The download will be available on this page at launch.
+
+### What are the system requirements?
+
+A Mac with macOS 14 or later. Groovari runs natively on Apple silicon and Intel processors. Windows, iOS and iPadOS are not supported.
+
+### Can I import my rekordbox library?
+
+Yes. In rekordbox, choose File, "Export Collection in xml format", and open the exported file in Groovari. Tracks, playlists, folders, hot cues, memory cues, loops and beatgrids are transferred, and you decide whether to include ratings, colors and comments. Your rekordbox library is not modified.
+
+### Can I import my Serato library?
+
+Yes. Groovari imports Serato crates, cue points, loops, beatgrids and track colors, including data stored in your music files. The files are never modified. Smart Crates are imported as regular playlists.
+
+### Which other libraries are supported?
+
+Traktor, Engine DJ, VirtualDJ and the Music app, as well as M3U, PLS and CUE files.
+
+### What are stems?
+
+Stems are the individual parts of a track. Groovari separates each track into Drums, Bass, Vocals and Music, so you can mute, isolate or blend them while it plays.
+
+### Is my music uploaded for analysis or stem separation?
+
+No. Beat analysis, key detection, loudness analysis and stem separation run entirely on your Mac. Groovari does not require an account or an internet connection.
+
+### Does Sync work with live recordings and tempo changes?
+
+Yes. Groovari creates dynamic beatgrids that follow the tempo of a track, and Sync uses them to match tempo and phase. Every beatgrid can be edited by hand.
+
+### Which DJ controllers are supported?
+
+Groovari includes presets for 24 controllers from Pioneer DJ, AlphaTheta, Hercules and Reloop. The presets are based on the MIDI documentation of the manufacturers, and hardware verification is still pending. Other MIDI controllers can be assigned with MIDI Learn.
+
+### Can I use Groovari without a controller?
+
+Yes. Decks, mixer, pads and effects can be controlled with a mouse or trackpad, and keyboard shortcuts are available for playback and cueing.
+
+### Does Groovari work with Spotify, TIDAL or other streaming services?
+
+No. Groovari plays audio files stored on your drives.
+
+### Can I prepare USB drives for CDJs?
+
+Not yet. Groovari can export playlists with cues and beatgrids as rekordbox XML. USB export for club players is planned.
+
+### Can I record my sets?
+
+Yes. Groovari records the master output as a 24-bit WAV file and creates a timestamped tracklist automatically.

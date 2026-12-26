@@ -6,14 +6,14 @@ Mix local tracks on your Mac. Line up two tracks on stacked waveforms, drop a cu
 
 **[Download Faderfield 0.34.0 for Mac](https://github.com/alexanderihyde-sudo/Faderfield-DJ/releases/download/v0.34.0-beta/Faderfield-0.34.0-macOS.zip)** · [Release notes and checksum](https://github.com/alexanderihyde-sudo/Faderfield-DJ/releases/tag/v0.34.0-beta)
 
-**Requires macOS 14 or later.** The same download runs on Apple silicon and Intel Macs. This beta uses an ad hoc signature and has not been notarized by Apple. macOS may block it on first launch. [Apple’s guide to opening downloaded apps](https://support.apple.com/en-us/102445)
+**Requires macOS 14 or later.** The same download runs on Apple silicon and Intel Macs. This beta uses an ad hoc signature and has not been notarized by Apple. macOS may block it on first launch. If it does, go to **System Settings → Privacy & Security**, scroll down, and choose **Open Anyway**. [Apple’s guide to opening downloaded apps](https://support.apple.com/en-us/102445)
 
 ## Your first mix
 
 1. Unzip the download and open **Faderfield Private Beta**. Press **⌘O** to import two tracks from your Mac.
-2. Open **Settings → Mixer & audio** and choose your master output. Drag one track onto a deck to start playback. Use the other deck to prepare your next track.
+2. Open **Settings → Audio** and choose your master output. Start with the volume low. Drag one track onto a deck to start playback. Dropping a track on the other deck also starts it, so lower that deck’s channel fader first when you prepare your next track.
 3. Line up the incoming track using the waveforms and headphone cue. Use the channel faders or crossfader to bring it into the mix.
-4. To capture a set, switch to **Complex** mode and use **Record**. Stop recording to finish the WAV file.
+4. To capture a set, open the **…** menu and choose **Record mix…**. Stop recording to finish the WAV file.
 
 ## Inside the beta
 
