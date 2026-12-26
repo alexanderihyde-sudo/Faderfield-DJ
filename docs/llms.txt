@@ -3,6 +3,8 @@
 > Groovari is DJ software for Mac with large stacked waveforms, two or four decks, beat sync, real-time stems, 27 effects, a sampler and Automix. Imports rekordbox, Serato and Traktor libraries.
 
 Website: https://groovari.com/
+TikTok: https://www.tiktok.com/@groovari
+Instagram: https://www.instagram.com/groovari/
 Status: in development. The download will be available at https://groovari.com/ at launch.
 
 ## Technical specifications
